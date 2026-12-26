@@ -1,4 +1,4 @@
-<img src="site/images/logo.png" width="96" alt="DIOA">
+<img src="site/images/icone.png" width="96" alt="DIOA">
 
 # DIOA
 
